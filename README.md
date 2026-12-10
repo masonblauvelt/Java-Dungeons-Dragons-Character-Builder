@@ -1,2 +1,1 @@
-#Java Dungeons & Dragons
 A Java-based Dungeons & Dragons character creation program that allows users to build custom characters by selecting a species, class, and subclass. Implements object-oriented programming concepts including inheritance, abstraction, polymorphism, method overriding, and interfaces. Features multiple character subclasses, customizable character attributes, species-specific stat bonuses, class descriptions, special abilities, and spell selection with casting functionality.
